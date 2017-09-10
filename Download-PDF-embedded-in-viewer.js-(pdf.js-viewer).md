@@ -1,0 +1,2 @@
+Press F12 (developer tools). Go to Network. It starts recording the transactions with server.
+Then press F5 for reloading the page. Then you have all the transactions. Then, just copy link of the PDF file and open in another window. You then open the raw PDF file, which can be downloaded.
