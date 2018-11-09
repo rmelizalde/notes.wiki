@@ -1,0 +1,1 @@
+Check in help->about folders. Copy plugin/lua dissector into personal folder
