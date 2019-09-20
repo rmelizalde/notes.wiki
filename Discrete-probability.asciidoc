@@ -2,3 +2,6 @@ https://en.wikibooks.org/wiki/High_School_Mathematics_Extensions/Discrete_Probab
 
 https://github.com/rmelizalde/notes/blob/master/Discrete_Probability.pdf
 
+https://github.com/rmelizalde/notes/blob/master/Combination.pdf
+
+https://github.com/rmelizalde/notes/blob/master/Binomial_theorem.pdf
